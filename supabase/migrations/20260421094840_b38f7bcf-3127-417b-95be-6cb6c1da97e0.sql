@@ -1,0 +1,1 @@
+UPDATE public.orders SET mpesa_checkout_request_id=NULL, payment_status='unpaid', status='pending', admin_notes=NULL WHERE order_number='LX-9B0DEB2A';

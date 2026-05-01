@@ -1,0 +1,1 @@
+UPDATE public.orders SET mpesa_checkout_request_id='ws_CO_TEST_123456789' WHERE order_number='LX-9B0DEB2A';
